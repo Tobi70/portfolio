@@ -1,0 +1,8 @@
+alvaroalanis.com {
+    encode gzip zstd
+    reverse_proxy portfolio:80
+}
+
+www.alvaroalanis.com {
+    redir https://alvaroalanis.com{uri} permanent
+}
